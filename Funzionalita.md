@@ -1,5 +1,3 @@
-# 🎮 Funzionalità
-
 Le funzionalità principali di The Lost Packet sono le seguenti:
 
 ## Scelta del personaggio
