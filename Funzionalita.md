@@ -1,4 +1,4 @@
-Le funzionalità principali di The Lost Packet sono le seguenti:
+Le **funzionalità principali** di The Lost Packet sono le seguenti:
 
 ## Scelta del personaggio
 Il giocatore può scegliere, prima dell'inizio della partita, il personaggio con cui affrontare la partita.
