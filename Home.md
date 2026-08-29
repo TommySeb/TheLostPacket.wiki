@@ -14,7 +14,7 @@ L'obiettivo del gioco è sconfiggere tutti gli avversari e recuperare il pacchet
 * 🧠 [[Responsabilità delle Classi](Responsabilita-delle-Classi)]
 * 🔌 [[Classi, Interfacce e Responsabilità assegnate](Classi,-Interfacce-e-Responsabilità-assegnate)]
 * 💾 [[Organizzazione dei Dati e Persistenza](Organizzazione-Dati)]
-* 🔄 [[Estendibilità](Estendibilita)]
+* 🔄 [[Estendibilità](Estendibilità)]
 * 🤖 [[Uso dell'AI](Uso-dell-AI)]
 
 ---
