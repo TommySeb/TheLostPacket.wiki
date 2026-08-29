@@ -9,7 +9,7 @@ L'obiettivo del gioco è sconfiggere tutti gli avversari e recuperare il pacchet
 
 ## 📑 Indice della Wiki
 
-* 🎮 [[Funzionalità](Funzionalita)]
+* 🎮 [[Funzionalità](Funzionalità)]
 * 🖥️ [[Interfaccia Grafica](Interfaccia-Grafica)]
 * 🧠 [[Responsabilità delle Classi](Responsabilita-delle-Classi)]
 * 🔌 [[Classi, Interfacce e Responsabilità assegnate](Classi,-Interfacce-e-Responsabilità-assegnate)]
