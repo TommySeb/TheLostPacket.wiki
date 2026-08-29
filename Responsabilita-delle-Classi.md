@@ -9,7 +9,8 @@ Le **responsabilità** individuate all'interno del progetto sono le seguenti:
 * Associare gli ambienti al loro sfondo e sottofondo musicale;
 * Associare gli attacchi alle loro descrizioni;
 * Rappresentare un giocatore virtuale (bot);
-* Rappresentare un personaggio del gioco;
+* Definire le operazioni che un personaggio deve poter effettuare;
+* Rappresentare un personaggio del gioco e implementare i comportamenti comuni;
 * Convertire una lista di attacchi in un elenco di opzioni;
 * Gestire numeri casuali e probabilità;
 * Generare i livelli del gioco;
