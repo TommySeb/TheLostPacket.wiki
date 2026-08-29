@@ -8,4 +8,4 @@ Per ogni finestra si è deciso di creare tre file:
 Così da garantire una separazione tra struttura, stile e metodi di una finestra.
 
 ## Gestore delle finestre
-Nel progetto è stata realizzata un'apposita classe, chiamata **GestoreFinestre**, che si occupa di aprire nuove finestre a partire da un file .fxml specificato.
+Nel progetto è stata realizzata un'apposita classe, chiamata `GestoreFinestre`, che si occupa di aprire nuove finestre a partire da un file .fxml specificato.
