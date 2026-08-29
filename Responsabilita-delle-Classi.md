@@ -17,4 +17,4 @@ Le **responsabilità** individuate all'interno del progetto sono le seguenti:
 * Caricare le immagini dalle risorse di progetto;
 * Riprodurre le risorse musicali.
 
-Per maggiori informazioni sulle associazioni responsabilità-classi, visitare la pagina della Wiki [Classi, Interfacce e Responsabilità assegnate](Classi-Interfacce)
+Per maggiori informazioni sulle associazioni responsabilità-classi, visitare la pagina della Wiki [Classi, Interfacce e Responsabilità assegnate](Classi,-Interfacce-e-Responsabilità-assegnate)
